@@ -1,0 +1,96 @@
+body {
+  margin: 0;
+  background-color: gainsboro;
+  min-width: 980px;
+}
+
+header {
+  background: fixed url("../img/header_bg.png") no-repeat;
+  background-size: 100% 150px;
+  height: 150px;
+  position: relative;
+}
+
+.main_block,
+.find_form {
+  border: rgb(79, 78, 85) solid;
+  border-radius: 30px;
+  margin: 30px auto;
+  background-color: rgba(255, 255, 255, 0.705);
+}
+
+.main_block {
+  width: 900px;
+}
+
+.find_form {
+  width: 500px;
+}
+
+h2 {
+  text-align: center;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  margin-bottom: 40px;
+}
+
+img {
+  margin-left: 60px;
+  margin-top: 10px;
+}
+
+.find_form img {
+  float: left;
+  height: 310px;
+  width: 210px;
+}
+
+.main_block img {
+  display: inline-block;
+  height: 100px;
+  width: 150px;
+  margin-bottom: 30px;
+}
+
+.choose_item label {
+  width: 230px;
+  display: inline-block;
+  margin: 15px 27px;
+  font-weight: bold;
+  color: rgb(17, 0, 49);
+  font-size: 18px;
+}
+
+.choose_item input {
+  border: rgb(139, 0, 0) double;
+  height: 20px;
+}
+
+.choose_item select {
+  border: rgb(139, 0, 0) double;
+}
+
+.find_form button {
+  margin: 20px 200px 40px;
+  width: 90px;
+  height: 30px;
+  background-color: rgb(183, 208, 255);
+}
+
+#results {
+  width: 900px;
+  border-top: rgba(253, 174, 4, 0.753) dashed;
+  margin: auto;
+}
+
+.film {
+  border: rgb(79, 78, 85) solid;
+  border-radius: 30px;
+  background-color: rgba(255, 255, 255, 0.705);
+  width: 900px;
+  min-height: 330px;
+  margin-bottom: 10px;
+}
+
+p {
+  margin-left: 350px;
+}
